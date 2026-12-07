@@ -26,14 +26,14 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@biomejs/biome": "^2.6.3",
-    "@changesets/cli": "^3.0.3",
-    "@types/node": "^26.6.5",
-    "@vitest/coverage-v8": "^5.0.5",
-    "knip": "^6.43.0",
+    "@biomejs/biome": "^2.6.9",
+    "@changesets/cli": "^3.1.0",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
+    "knip": "^6.49.0",
     "publint": "^0.3.25",
-    "tsdown": "^0.23.2",
+    "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   }
 }
