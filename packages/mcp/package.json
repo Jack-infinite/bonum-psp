@@ -53,7 +53,7 @@
     "lint:package": "publint --strict && attw --pack . --profile esm-only"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "bonum-psp": "workspace:^",
     "zod": "^4.6.7"
   },
